@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <h2>⏳ Countdown to New Year 🎉</h2>
+    <div class="countdown-container">
+        <div class="circle days">
+            <div id="days">00</div>
+            <div class="label">DAYS</div>
+        </div>
+        <div class="circle hours">
+            <div id="hours">00</div>
+            <div class="label">HOURS</div>
+        </div>
+        <div class="circle minutes">
+            <div id="minutes">00</div>
+            <div class="label">MINUTES</div>
+        </div>
+        <div class="circle seconds">
+            <div id="seconds">00</div>
+            <div class="label">SECONDS</div>
+        </div>
+    </div>
+    <div class="controls"><button id="startBtn">Start</button><button id="pauseBtn">Pause</button></div>
+   
+    <div id="quoteBox"></div>
+    <div class="quote-controls"><button id="prevQuote">←</button><button id="nextQuote">→</button></div>
+    <div id="welcomeModal" class="modal">
+        <div class="modal-content"><span class="close" id="closeModal">&times;
+            </span>
+            <p>🚀 Welcome to Countdown & Quotes App — Stay motivated !</p>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
